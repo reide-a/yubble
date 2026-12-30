@@ -1,7 +1,18 @@
 # Yubble (prototype)
 
-A clickable web of a fictional college class: who knows whom, and through which groups.
-Every student is invented. No real student data belongs in this folder.
+An interactive database that shows how students and groups at Yale University are
+connected. The concept is based around "webs" built on "connections" between individuals,
+which are built and reinforced through mutual affiliations such as major, residential
+college, club membership, and friendship.
+
+The prototype is made up entirely of fake students. No real student data is found in this
+folder. The final product will only be base off of data made publicly available through
+existing apps like Yalies.io and information voluntarily provided by users. The final
+app will be behind Yale Central Authentication Service and require a @yale.edu email to 
+view. Students will not be required to make an account to opt out of having their
+basic information displayed
+
+This project is entirely human-directed with some programming done in Claude Code.
 
 ## Run it
 
@@ -43,7 +54,7 @@ Then open http://localhost:3010.
 3. A link between two other people shows only if you are connected to both and both allow it.
 4. A path shows only if everyone on it opted in. "No visible path" never says why.
 5. Someone who opted out, blocked you, or is unlisted looks the same as someone who doesn't exist.
-6. Sensitive groups are never imported and start private.
+6. Sensitive groups, such as identity-based groups, are never imported and start private.
 7. Someone you added shows as waiting, never as a connection, until they confirm.
 8. Sharing a group draws at most a faint line. It is never called a connection.
 
